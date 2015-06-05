@@ -2,10 +2,7 @@
 # With teeth and claws: Managing and restoring ecosystem services of an alpine cultural landscape
 ####(Orginal German title: Mit Zähnen und Klauen: Erhalt und Wiederherstellung von Ökosystemleistungen einer alpinen Kulturlandschaft)
 
-**Albin Blaschka**
-
-**Full German version available online at**
-**http://www.albinblaschka.info/zuk/**
+**Albin Blaschka (albin.blaschka@standortsanalyse.net)**
 
 With this work, which is based on a national project with the title „Innovative High-Pasture Management with Sheep for a Sustainable Land-Use of an Alpine Cultural Landscape“, at the Agricultural Research and Education Centre Raumberg-Gumpenstein, part of the Austrian federal ministry for Agriculture, Forestry, Environment and Water Management continuing the work of the EU INTERREG IIIB project „AlpiNet GHEEP“ it was possible to develop a sustainable land use concept for an alpine, Central European cultural landscape, fulfilling requirements of agricultural practice, touristic needs and societal challenges.
 The basis for the study were the following five hypotheses, which were confirmed with the results of the work:
