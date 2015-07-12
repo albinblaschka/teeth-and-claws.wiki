@@ -1,3 +1,5 @@
+### Mit Zähnen und Klauen: Erhalt und Wiederherstellung von Ökosystemleistungen einer alpinen Kulturlandschaft
+
 # Das Projekt
 
 Mit dieser Arbeit, basierend auf dem nationalem Projekt mit dem Titel "Innovatives Almmanagement durch gezielte Beweidung mit Schafen zur nachhaltigen Bewirtschaftung der alpinen Kulturlandschaft" (AGRAM), durchgeführt am Lehr- und Forschungszentrum für Landwirtschaft Raumberg-Gumpenstein, einer Dienststelle des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (Österreich), aufbauend auf dem EU INTERREG IIIB Projekt AlpiNet GHEEP, wurde auf Basis von Anforderungen der landwirtschaftlichen Praxis gezeigt, touristischen Bedürfnissen und allgemeiner gesellschaftlichen Wünschen ein für alle Beteiligten tragfähiges Nutzungskonzept für eine alpine mitteleuropäische Kulturlandschaft zu schaffen und zum Erhalt der Almwirtschaft beizutragen.
