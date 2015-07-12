@@ -11,7 +11,7 @@ Mit Hilfe eines Almbewertungsmodells, einem multivariatem Verfahren die Qualitä
 
 # Renaturierung
 
-Zur Untersuchung der Renaturierung von verbuschten Weiden durch gezielte Beweidung wurde ein Versuch nach faktoriellem Muster mit vier Wiederholungen für Untersuchungen der Vegetationsveränderungen eingerichtet. Es konnte festgestellt werden, dass Renaturierung von verbuschenden oder bereits weitgehend verbuschten subalpinen Weideflächen mit Schafen nach einem Zeitraum von 3-5 Jahren möglich ist. Die Ergebnisse zeigten im Vergleich zusätzlich, dass unter einer Besatzdichte von 0,2 GVE/ha*a Zwergsträucher in einem Bestand zunehmen, eine Besatzdichte von 0,2 GVE/ha*a bis 0,4 GVE/ha*a die Deckung der Zwergsträucher konstant hält und ein effizientes Zurückdrängen erst ab rund 0,4 GVE/ha*a möglich ist.
+Zur Untersuchung der Renaturierung von verbuschten Weiden durch gezielte Beweidung wurde ein Versuch nach faktoriellem Muster mit vier Wiederholungen für Untersuchungen der Vegetationsveränderungen eingerichtet. Es konnte festgestellt werden, dass Renaturierung von verbuschenden oder bereits weitgehend verbuschten subalpinen Weideflächen mit Schafen nach einem Zeitraum von 3-5 Jahren möglich ist. Die Ergebnisse zeigten im Vergleich zusätzlich, dass unter einer Besatzdichte von 0,2 GVE/ha x a Zwergsträucher in einem Bestand zunehmen, eine Besatzdichte von 0,2 GVE/ha x a bis 0,4 GVE/ha x a die Deckung der Zwergsträucher konstant hält und ein effizientes Zurückdrängen erst ab rund 0,4 GVE/ha x a möglich ist.
 
 # Ökonomische Bewertung
 
